@@ -1,0 +1,11 @@
+av==19.1.0
+joblib==1.6.0
+matplotlib==3.11.2
+mediapipe==0.10.35
+numpy==2.5.5
+opencv-python==5.1.0.95
+pandas==3.1.2
+pillow==13.0.0
+scikit-learn==1.10.0
+streamlit==1.69.0
+streamlit-webrtc==0.79.1
