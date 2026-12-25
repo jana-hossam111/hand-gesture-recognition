@@ -3,7 +3,7 @@ I built an app that recognizes 10 static hand gestures from a live webcam or an 
 
 **Gestures:** like, dislike, peace, ok, palm, stop, fist, four, call, rock
 
-**Demo:** not deployed yet
+**Demo:** (https://jana-hand-gesture.streamlit.app/)
 
 ## How it works
 1. MediaPipe finds 21 points on the hand.
